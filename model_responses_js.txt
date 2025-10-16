@@ -1,9 +1,9 @@
 Response from model gpt-4o:
-Negativo. El sentimiento es negativo porque el usuario expresa su insatisfacción con el servicio y la frustración de que el producto haya dejado de funcionar poco después de la compra.
+Negativo. El usuario expresa insatisfacción y frustración debido al mal funcionamiento del producto poco después de la compra.
 --------------------------------------------------------------------------------
 Response from model mistralai--mistral-large-instruct:
- La opinión de la solicitud del usuario es negativa. La justificación de esta clasificación es que el usuario afirma explícitamente que están "muy descontentos" e informa de un problema con el producto que se detiene para trabajar.
+ La opinión de la solicitud del usuario es **negativa**. La justificación de esta clasificación es el uso de la frase "muy infeliz" y la denuncia sobre el producto que no funciona después de un corto período.
 --------------------------------------------------------------------------------
 Response from model anthropic--claude-3.5-sonnet:
-Sentimiento: Justificación negativa: El usuario expresa una clara insatisfacción usando palabras como "muy infeliz" y se queja sobre el fallo del producto en un corto período de tiempo, lo que indica un fuerte sentimiento negativo.
+Sentimiento: Justificación negativa: El usuario expresa explícitamente la infelicidad y la frustración por el fallo del producto poco después de la compra, utilizando palabras como "muy infeliz" e indicando un fallo prematuro del producto.
 --------------------------------------------------------------------------------
